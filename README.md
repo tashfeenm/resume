@@ -1,6 +1,6 @@
 # Tashfeen Mahmud — Resume
 
-Technical Writer & Information Architect — Developer Docs, Onboarding & AI-Assisted Content Workflows.
+Technical Writer & Information Architect — Developer Docs, Onboarding & Training, AI-Assisted Content Workflows.
 Langley, BC · [LinkedIn](https://www.linkedin.com/in/tashfeenca) · [GitHub](https://github.com/tashfeenm)
 
 This repository publishes one resume in three formats, all generated from a single structured source so they never disagree.
