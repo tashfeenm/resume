@@ -7,8 +7,10 @@
 - [Structured JSON](for-agents/resume.json): same content, structured
 
 ## Human version
-- [Web page](https://tashfeenm.github.io/resume/): one-page release-notes layout
-- [PDF](for-humans/Tashfeen_Mahmud_Resume.pdf): tagged one-page PDF of the web page
+- [Web page](https://tashfeenm.github.io/resume/): release-notes layout with views for Documentation (#documentation), Training (#training) and AI Enablement (#ai-enablement); all views are in the page source
+- [PDF, Documentation view](for-humans/Tashfeen_Mahmud_Resume.pdf): tagged one-page PDF
+- [PDF, Training view](for-humans/Tashfeen_Mahmud_Resume_Training.pdf): tagged one-page PDF
+- [PDF, AI Enablement view](for-humans/Tashfeen_Mahmud_Resume_AI_Enablement.pdf): tagged one-page PDF
 
 ## Contact
 - [Email](mailto:tashfeenmahmud@gmail.com): tashfeenmahmud@gmail.com

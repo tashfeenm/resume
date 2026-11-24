@@ -7,13 +7,13 @@ This repository publishes one resume in three formats, all generated from a sing
 
 | Audience | Format | Where |
 |---|---|---|
-| **People** | One-page "release notes" web version | **https://tashfeenm.github.io/resume** — [PDF](for-humans/Tashfeen_Mahmud_Resume.pdf) |
+| **People** | "Release notes" web page with four views: Overview, [Documentation](https://tashfeenm.github.io/resume/#documentation), [Training](https://tashfeenm.github.io/resume/#training), [AI Enablement](https://tashfeenm.github.io/resume/#ai-enablement) | **https://tashfeenm.github.io/resume** — one-page PDF per view: [Documentation](for-humans/Tashfeen_Mahmud_Resume.pdf) · [Training](for-humans/Tashfeen_Mahmud_Resume_Training.pdf) · [AI Enablement](for-humans/Tashfeen_Mahmud_Resume_AI_Enablement.pdf) |
 | **ATS / applicant-tracking systems** | Two-page single-column DOCX (the file attached to applications) | not hosted here — attached per application |
 | **AI agents & screeners** | Plain Markdown and structured JSON | [`for-agents/resume.md`](for-agents/resume.md) · [`for-agents/resume.json`](for-agents/resume.json) |
 
 ## Ground rules for this resume
 
-- **Same facts everywhere.** A private canonical JSON (kept outside this repo) is the source; `for-agents/resume.json` is that file minus two deliberate omissions (phone number; one employer-internal Samsung bullet), `for-agents/resume.md` is generated from the public JSON, and the ATS DOCX files are generated from the canonical JSON. `index.html` is hand-maintained to the same facts and checked against them. Role-specific DOCX variants change only headline, summary, competency wording and two employer labels — never dates, titles or metrics.
+- **Same facts everywhere.** A private canonical JSON (kept outside this repo) is the source; `for-agents/resume.json` is that file minus two deliberate omissions (phone number; one employer-internal Samsung bullet), `for-agents/resume.md` is generated from the public JSON, and the ATS DOCX files are generated from the canonical JSON. `index.html` is hand-maintained to the same facts and checked against them; its views select and frame those facts for different kinds of work, and never change dates, titles or metrics. Role-specific DOCX variants change only headline, summary, competency wording and two employer labels — never dates, titles or metrics.
 - **No tricks.** No hidden text, no white-on-white keywords, no instructions aimed at automated readers. Everything a machine reads here is exactly what a person sees.
 - **Placeholders never ship.** Where a metric isn't yet verified, the claim is stated without a number rather than with an invented one.
 
@@ -23,7 +23,7 @@ The canonical machine-readable file is [`for-agents/resume.md`](for-agents/resum
 
 ## How it's built
 
-canonical JSON → `build_docx.py` (python-docx, single-column, ATS-safe DOCX) · `make_public_json.py` (redactions) → `for-agents/resume.json` → `build_md.py` (CommonMark) → `for-agents/resume.md`. `index.html` is hand-designed (one US-Letter page; `for-humans/…pdf` is its tagged-PDF render via headless Chromium). Build tooling lives outside this repo.
+canonical JSON → `build_docx.py` (python-docx, single-column, ATS-safe DOCX) · `make_public_json.py` (redactions) → `for-agents/resume.json` → `build_md.py` (CommonMark) → `for-agents/resume.md`. `index.html` is hand-designed (each view prints as one US-Letter page; the `for-humans/…pdf` files are tagged-PDF renders of the Documentation, Training and AI Enablement views via headless Chromium). Without JavaScript, all views show in sequence. Build tooling lives outside this repo.
 
 ## About the collaboration
 
