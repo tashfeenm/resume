@@ -118,7 +118,7 @@ Screenwriter, Film Real (2014–2016; “Why Knot” documentary, Netflix) · We
 
 ## Education & Professional Development
 
-B.Sc. Computer Engineering, second major in English (minor: Mathematics), North South University (2006) · M.A. English Language & Literature (focus: cognitive linguistics, adult education, and learning strategies for autistic learners), University of British Columbia (2009) · Designing APIs with OpenAPI, OpenAPI Initiative (2024) · AI Bootcamp for Product & Business Managers, Stanford University (2023) · Elements of AI, University of Helsinki (2022)
+B.Sc. Computer Engineering, second major in English (minor: Mathematics), North South University (2006) · M.A. English Language & Literature (focus: cognitive linguistics, adult education, and learning strategies for autistic learners), University of British Columbia (2009) · Designing APIs with OpenAPI, OpenAPI Initiative (2024) · AI for Business Leaders, Maven (2023) · Artificial Intelligence for Product and Business Managers, Stanford University (2023) · Elements of AI, University of Helsinki (2020)
 
 ## Technical Skills
 
